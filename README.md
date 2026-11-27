@@ -1,7 +1,9 @@
 # Homebrew tap for pii-roundtrip
 
 ```sh
-brew install --cask beskvladimir-create/tap/pii-roundtrip
+brew tap beskvladimir-create/tap
+brew trust beskvladimir-create/tap   # Homebrew asks this once for any third-party tap
+brew install --cask pii-roundtrip
 ```
 
 Installs the signed and notarised Mac app (Apple silicon, macOS 14 or later) from the
